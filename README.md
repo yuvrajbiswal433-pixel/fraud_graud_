@@ -18,6 +18,8 @@ FraudGuard uses machine learning to classify transactions as legitimate or poten
 
 ```text
 IEEE_FRAUD_DETECTION/
+├── screenshots/
+│   └── fraud_guard.png
 ├── app.py
 ├── frontend_2.py
 ├── preprocessing.py
@@ -33,42 +35,48 @@ IEEE_FRAUD_DETECTION/
 
 - Transaction fraud prediction.
 - Custom preprocessing pipeline.
-- Machine learning classification.
+- Machine learning classification using XGBoost.
 - REST API built with FastAPI.
 - Interactive Streamlit frontend.
 - Docker-based application setup.
 
-## Application Screenshots
+## Application Screenshot
 
-![Dashboard](screenshots/fraud_guard.png)
+![FraudGuard Dashboard](screenshots/fraud_guard.png)
 
 ## Run Locally with Docker
 
-Clone the repository:
+### Clone the repository
 
 ```bash
 git clone https://github.com/yuvrajbiswal433-pixel/fraud_graud_.git
 cd fraud_graud_
 ```
 
-Build and start the application:
+### Build and start the application
 
 ```bash
 docker compose up --build
 ```
 
-Access the application:
+### Access the application
 
-- Frontend: http://localhost:8501
-- API: http://localhost:8000
-- API documentation: http://localhost:8000/docs
+- **Frontend:** http://localhost:8501
+- **API:** http://localhost:8000
+- **API Documentation:** http://localhost:8000/docs
 
 ## Model Evaluation
 
-Add your verified model evaluation results here, including ROC-AUC, PR-AUC, precision, recall and F1-score.
+Add your verified model evaluation metrics here:
+
+- ROC-AUC:
+- PR-AUC:
+- Precision:
+- Recall:
+- F1-score:
 
 ## Author
 
-Yuvraj Biswal
+**Yuvraj Biswal**
 
-[GitHub](https://github.com/yuvrajbiswal433-pixel)
+[GitHub Profile](https://github.com/yuvrajbiswal433-pixel)
