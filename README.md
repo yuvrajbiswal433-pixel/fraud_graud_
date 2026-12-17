@@ -36,7 +36,7 @@ IEEE_FRAUD_DETECTION/
 - Transaction fraud prediction.
 - Custom preprocessing pipeline.
 - Machine learning classification using XGBoost.
-- REST API built with FastAPI.
+-  FastAPI.
 - Interactive Streamlit frontend.
 - Docker-based application setup.
 
