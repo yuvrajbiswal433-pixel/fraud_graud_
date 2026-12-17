@@ -42,7 +42,7 @@ IEEE_FRAUD_DETECTION/
 
 ## Application Screenshot
 
-![FraudGuard Dashboard](screenshots/fraud_guard.png)
+![FraudGuard Dashboard](./screenshots/fraud_guard.png)
 
 ## Run Locally with Docker
 
