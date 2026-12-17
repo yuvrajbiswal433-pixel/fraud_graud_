@@ -48,7 +48,7 @@ screenshots/
 └── prediction.png
 ```
 
-![Dashboard](fraud_guard.png)
+![Dashboard](screenshorts/fraud_guard.png)
 
 ## Run Locally with Docker
 
