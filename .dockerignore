@@ -1,0 +1,32 @@
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Dataset files
+*.csv
+*.parquet
+*.zip
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
