@@ -40,15 +40,7 @@ IEEE_FRAUD_DETECTION/
 
 ## Application Screenshots
 
-Add your screenshots here:
-
-```text
-screenshots/
-├── dashboard.png
-└── prediction.png
-```
-
-![Dashboard](screenshorts/fraud_guard.png)
+![Dashboard](screenshots/fraud_guard.png)
 
 ## Run Locally with Docker
 
